@@ -105,7 +105,6 @@
     pointer-events:none;z-index:9998;transform:translate(-50%,-50%);
     transition:width .2s,height .2s,background .2s;
   }
-  #cursor-dot.hovered{width:36px;height:36px;background:rgba(0,229,255,0.18);box-shadow:0 0 18px var(--cyan);}
   @media (max-width:768px){
     #cursor-glow,#cursor-dot{display:none;}
     body{cursor:auto;}
@@ -243,7 +242,7 @@
   .hero-typed-wrap{
     font-size:clamp(1.1rem,3vw,1.7rem);font-weight:600;color:var(--white);margin-top:18px;min-height:2.4rem;
   }
-  .hero-typed-wrap .cursor-bar{color:var(--cyan);animation:pulse 1s infinite;}
+  .hero-typed-wrap .cursor-bar{color:var(--cyan);}
   #typed{color:var(--cyan);}
   .hero-desc{
     color:var(--muted);max-width:520px;margin-top:18px;line-height:1.8;font-size:1rem;
@@ -504,4 +503,6 @@
 
   <!-- STATS -->
   <section class="layer section-pad !pt-0">
-    <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-c
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-5">
+      <div class="glass stat-card hud" data-aos="fade-up" data-aos-delay="0">
+        <div class="stat-num"><span class="coun
